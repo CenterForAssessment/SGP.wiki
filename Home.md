@@ -1,1 +1,11 @@
-Welcome to the SGP wiki!
+Welcome to the SGP Package Wiki. This wiki supplies technical details associated with the calculation of student growth percentiles and percentile growth trajectories
+using the [R Software Environment](http://www.r-project.org/) in conjunction with the [SGP Package](http://centerforassessment.github.io/SGP/).
+
+Broadly, the SGP analysis of the longitudinal student data takes place in two steps:
+
+1. [Data Preparation](https://github.com/CenterForAssessment/SGP/wiki/Data-Preparation)
+2. [Data Analysis](https://github.com/CenterForAssessment/SGP/wiki/Data-Analysis)
+
+Those familiar with data analysis are aware that the bulk of the effort in the above two step process lies with Step 1: 
+[Data Preparation](https://github.com/CenterForAssessment/SGP/wiki/Data-Preparation). Following thorough data preparation, data analysis using the 
+[SGP Package](http://centerforassessment.github.io/SGP/) takes clean data and makes it as easy as possible to calculate, output, and visualize the results from SGP analyses.
