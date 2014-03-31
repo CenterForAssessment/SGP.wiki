@@ -1,6 +1,3 @@
-Data Preparation
-================
-
 The following provides thorough **SGP** data formatting/preparation specifications for
 utilizing the utility function of the SGP package (Betebenner, VanIwaarden, Domingue, and Shang, 2014). To help
 illustrate these specifications there is an embedded data set, , within
