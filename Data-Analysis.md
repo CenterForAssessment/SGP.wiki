@@ -13,7 +13,7 @@ that "wrap" the above 6 steps into a single function call, simplifying the sourc
 
 
 
-```rmd
+```S
 #####################################################################################
 ###
 ### R Script for Demonstration SGP analyses

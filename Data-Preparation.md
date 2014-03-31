@@ -23,7 +23,7 @@ would contain all available information for a single student. For
 example, here are the first four rows (only the first 8 columns) of the
 sample data:
 
-```coffee
+```
 > sgpData_LONG[1:4,1:7]
 ID LAST_NAME FIRST_NAME CONTENT_AREA   YEAR GRADE SCALE_SCORE
 1 1000079   Nixon  Daniela MATHEMATICS 2006_2007   8     463
