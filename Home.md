@@ -7,5 +7,5 @@ Broadly, SGP analysis of longitudinal student data takes place in two steps:
 2. [Data Analysis](https://github.com/CenterForAssessment/SGP/wiki/Data-Analysis)
 
 Those familiar with data analysis in general are aware that the bulk of the effort in the above two step process lies with Step 1: 
-[Data Preparation](https://github.com/CenterForAssessment/SGP/wiki/Data-Preparation). Following thorough data preparation, data analysis using the 
-[SGP Package](http://centerforassessment.github.io/SGP/) takes clean data and makes it as easy as possible to calculate, output, and visualize the results from SGP analyses.
+[Data Preparation](https://github.com/CenterForAssessment/SGP/wiki/Data-Preparation). Dirty data leads to headaches :weary:. With good data preparation, data analysis using the 
+[SGP Package](http://centerforassessment.github.io/SGP/) is simple and makes it as easy as possible to calculate, output, and visualize the results from SGP analyses. :smile:
