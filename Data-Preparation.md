@@ -2,7 +2,7 @@ This wiki page provides **SGP** data formatting/preparation documentation for
 utilizing the higher level utility functions of the [SGP package](http://sgp.io) 
 (Betebenner, VanIwaarden, Domingue, and Shang, 2014). To help illustrate these formatting 
 specifications there is an exemplar data set, **sgpData_LONG**, embedded within
-the **SGP** package.  Ensuring your data is set up in the proper format will minimize 
+the [SGP Package](https://github.com/CenterForAssessment/SGP).  Ensuring your data is set up in the proper format will minimize 
 later problems often encountered in running SGP analyses. 
 
 
@@ -41,9 +41,10 @@ formatted (if applicable).
 -   `ID` This column contains the unique student identifiers. This variable is of class character.
 -   `CONTENT_AREA` This column describes the content area for a given row. Most data sets would 
      presumably contain *MATHEMATICS* and *READING*, but other values are possible. These values 
-     must be capitalized. If analyses utilize embedded meta-data contained in SGPstateData, then 
-     these names must match the states’ assessment information contained in the **SGPstateData** 
-     object that is embedded within the **SGP** package.  Please contact @dbetebenner to have meta-data added to this object.
+     must be capitalized. If analyses utilize embedded meta-data contained in [SGPstateData](https://github.com/CenterForAssessment/SGPstateData), then 
+     these names must match the states’ assessment information contained in the [SGPstateData](https://github.com/CenterForAssessment/SGPstateData) 
+     object that is embedded within the [SGP Package](https://github.com/CenterForAssessment/SGP).  
+     Please contact @dbetebenner to have meta-data added to this object.
 
 -   `YEAR` This column gives either the academic year (e.g., *2011_2012*
     as in the sample data) or the year in which the assessment took
@@ -73,7 +74,7 @@ visualization and reporting functionality:
 -   `ACHIEVEMENT_LEVEL` The achievement or proficiency category
     associated with each observed scale score. Values in this column
     should be an *ordered factor*, and should match the assessment program
-    information included in the *SGPstateData* object.
+    information included in the [SGPstateData](https://github.com/CenterForAssessment/SGPstateData) object.
 
 -   `FIRST_NAME` Student first name. A *character* or a *factor*.
 
@@ -119,11 +120,11 @@ Variable Name Lookup Table
 ---------------------
 
 If a user does not wish to rename the columns in their data to match the
-conventions used in the `SGP` package listed above, a variable name lookup can
+conventions used in the [SGP Package](https://github.com/CenterForAssessment/SGP) listed above, a variable name lookup can
 be provided that cross-references names provided by the user with names used 
-by the SGP package. Numerous examples are provided in the [Variable Name Lookup Folder](https://github.com/CenterForAssessment/SGPstateData/tree/master/Variable_Name_Lookup)
-which are embedded in the SGP package. 
-
+by the [SGP Package](https://github.com/CenterForAssessment/SGP). Numerous examples are provided in the 
+[Variable Name Lookup Folder](https://github.com/CenterForAssessment/SGPstateData/tree/master/Variable_Name_Lookup)
+which are embedded in the [SGP Package](https://github.com/CenterForAssessment/SGP). 
 
 
 Bibliography
