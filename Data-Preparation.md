@@ -1,5 +1,5 @@
 This wiki page provides **SGP** data formatting/preparation documentation for
-utilizing the higher level utility functions of the [SGP package](http://sgp.io) 
+utilizing the higher level utility functions of the [SGP Package](http://sgp.io) 
 (Betebenner, VanIwaarden, Domingue, and Shang, 2014). To help illustrate these formatting 
 specifications there is an exemplar data set, **sgpData_LONG**, embedded within
 the [SGP Package](https://github.com/CenterForAssessment/SGP).  Ensuring your data is set up in the proper format will minimize 
