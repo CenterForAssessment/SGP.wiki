@@ -1,4 +1,5 @@
-Welcome to the SGP Package Wiki. This wiki supplies technical details associated with the calculation of student growth percentiles and percentile growth trajectories
+Welcome to the [SGP Package Wiki](https://github.com/CenterForAssessment/SGP/wiki). 
+This wiki supplies technical details associated with the calculation of student growth percentiles and percentile growth trajectories
 using the [R Software Environment](http://www.r-project.org/) in conjunction with the [SGP Package](http://centerforassessment.github.io/SGP/).
 
 Broadly, SGP analysis of longitudinal student data takes place in two steps:
