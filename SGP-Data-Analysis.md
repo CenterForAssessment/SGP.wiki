@@ -1,4 +1,12 @@
+<a name='Introduction'/>
+## Introduction
+
 SGP calculation/analysis is conducted using the [R Software Environment](http://www.r-project.org/) in conjunction with the [SGP Package](http://centerforassessment.github.io/SGP/). Broadly, the calculation/analysis takes place in 6 steps.
+
+
+
+<a name='SGP-Analysis-in-6-Steps'/>
+## SGP Analysis in 6 Steps
 
 1. [```prepareSGP```](https://github.com/CenterForAssessment/SGP/blob/master/R/prepareSGP.R)
 2. [```analyzeSGP```](https://github.com/CenterForAssessment/SGP/blob/master/R/analyzeSGP.R)
@@ -7,10 +15,13 @@ SGP calculation/analysis is conducted using the [R Software Environment](http://
 5. [```visualizeSGP```](https://github.com/CenterForAssessment/SGP/blob/master/R/visualizeSGP.R)
 6. [```outputSGP```](https://github.com/CenterForAssessment/SGP/blob/master/R/outputSGP.R)
 
+
+<a name='SGP-Analysis-in-1-Step'/>
+## SGP Analysis in 1 Step
+
 Because these steps are almost always conducted simultaneously in operational SGP analyses, the [SGP Package](http://centerforassessment.github.io/SGP/) has wrapper functions 
 [```abcSGP```](https://github.com/CenterForAssessment/SGP/blob/master/R/abcSGP.R) and [```updateSGP```](https://github.com/CenterForAssessment/SGP/blob/master/R/updateSGP.R) 
 that "wrap" the above 6 steps into a single function call, simplifying the source code associated with the analysis.
-
 
 
 ```R

@@ -1,3 +1,6 @@
+<a name='Data-Formatting'/>
+## Data Formatting
+
 This wiki page provides **SGP** data formatting/preparation documentation for
 utilizing the higher level utility functions of the [SGP Package](http://sgp.io) 
 (Betebenner, VanIwaarden, Domingue, and Shang, 2014). To help illustrate these formatting 
@@ -116,21 +119,6 @@ visualization and reporting functionality:
     those groups is desired via summarizeSGP. 
 
 
-Variable Name Lookup Table
----------------------
+<a name='Data-Preparation'/>
+## Data Preparation
 
-If a user does not wish to rename the columns in their data to match the
-conventions used in the [SGP Package](https://github.com/CenterForAssessment/SGP) listed above, a variable name lookup can
-be provided that cross-references names provided by the user with names used 
-by the [SGP Package](https://github.com/CenterForAssessment/SGP). Numerous examples are provided in the 
-[Variable Name Lookup Folder](https://github.com/CenterForAssessment/SGPstateData/tree/master/Variable_Name_Lookup)
-which are embedded in the [SGP Package](https://github.com/CenterForAssessment/SGP). 
-
-
-Bibliography
-------------
-
-Betebenner, D. W., VanIwaarden, A., Domingue, B., and Shang, Y. (2014). SGP: An R Package for the Calculation and Visualization of Student Growth Percentiles & Percentile Growth Trajectories.
-
-R Development Core Team (2014). R: A language and environment for statistical computing. R Foundation for Statistical Computing, Vienna, Austria.
-3-900051-07-0.
