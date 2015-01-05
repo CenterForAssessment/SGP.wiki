@@ -22,7 +22,7 @@ all available information for that student. For example, here are the first four
 (and only the first 7 columns) of the sample data:
 
 ```
-library(SGPdata)
+> library(SGPdata)
 > sgpData_LONG[1:4,1:7]
        ID LAST_NAME FIRST_NAME CONTENT_AREA      YEAR GRADE SCALE_SCORE
 1 1000372   Daniels      Corey  MATHEMATICS 2011_2012     3         435
