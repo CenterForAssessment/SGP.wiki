@@ -1,15 +1,14 @@
 <a name='Data-Formatting'/>
 ## Data Formatting
 
-This wiki page provides **SGP** data formatting/preparation documentation for
-utilizing the higher level utility functions of the [SGP Package](http://sgp.io) 
-(Betebenner, VanIwaarden, Domingue, and Shang, 2014). To help illustrate these formatting 
-specifications there is an exemplar data set, **sgpData_LONG**, embedded within
-the [SGP Package](https://github.com/CenterForAssessment/SGP).  Ensuring your data is set up in the proper format will minimize 
+This wiki page provides **SGP** data formatting/preparation instructions for
+utilizing the higher level utility functions of the [SGP Package](http://sgp.io). 
+To help illustrate these formatting specifications there is an exemplar data set, **sgpData_LONG**, embedded within
+the [SGPdata Package](https://github.com/CenterForAssessment/SGPdata).  Ensuring your data is set up in the proper format will minimize 
 later problems often encountered in running SGP analyses. 
 
 
-Data must be in long format
+Data should be in long format
 ---------------------------
 
 The first and most basic requirement for the data is that it
@@ -23,6 +22,7 @@ all available information for that student. For example, here are the first four
 (and only the first 7 columns) of the sample data:
 
 ```
+library(SGPdata)
 > sgpData_LONG[1:4,1:7]
        ID LAST_NAME FIRST_NAME CONTENT_AREA      YEAR GRADE SCALE_SCORE
 1 1000372   Daniels      Corey  MATHEMATICS 2011_2012     3         435
@@ -41,7 +41,7 @@ The following table gives the variables that are required for the
 calculation of Student Growth Percentiles and how they should be
 formatted (if applicable).
 
--   `ID` This column contains the unique student identifiers. This variable is of class character.
+-   `ID` This column contains the unique student identifiers. This variable is of class *character*.
 -   `CONTENT_AREA` This column describes the content area for a given row. Most data sets would 
      presumably contain *MATHEMATICS* and *READING*, but other values are possible. These values 
      must be capitalized. If analyses utilize embedded meta-data contained in [SGPstateData](https://github.com/CenterForAssessment/SGPstateData), then 
@@ -121,4 +121,3 @@ visualization and reporting functionality:
 
 <a name='Data-Preparation'/>
 ## Data Preparation
-
