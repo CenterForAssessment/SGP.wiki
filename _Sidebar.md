@@ -2,7 +2,7 @@
 
 * [[SGP Data Preparation]]
   * [[Data Formatting|SGP-Data-Preparation#wiki-Data-Formatting]]
-  * [[Data Preparation for R|SGP-Data-Preparation#wik-Data-Preparation-for-R]]
+  * [[Data Preparation for R|SGP-Data-Preparation#wiki-Data-Preparation-for-R]]
 
 * [[SGP Data Analysis]]
   * [[Introduction|SGP-Data-Analysis#wiki-Introduction]]
