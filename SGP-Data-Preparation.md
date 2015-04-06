@@ -119,5 +119,5 @@ visualization and reporting functionality:
     those groups is desired via summarizeSGP. 
 
 
-<a name='Data-Preparation'/>
+<a name='Data-Preparation-for-R'/>
 ## Data Preparation
