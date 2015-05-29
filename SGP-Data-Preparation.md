@@ -2,10 +2,21 @@
 ## Data Formatting
 
 This wiki page provides **SGP** data formatting/preparation instructions for
-utilizing the higher level utility functions of the [SGP Package](http://sgp.io). 
+utilizing the higher level utility functions of the [SGP Package](https://github.com/CenterForAssessment/SGP). 
 To help illustrate these formatting specifications there is an exemplar data set, **sgpData_LONG**, embedded within
 the [SGPdata Package](https://github.com/CenterForAssessment/SGPdata).  Ensuring your data is set up in the proper format will minimize 
 later problems often encountered in running SGP analyses. 
+
+
+WIDE versus LONG data format
+----------------------------
+
+There a two formats for representing longtidinal (time dependent) student assessment data: WIDE and LONG format. For WIDE format data, each case/row
+represents a unique student and columns represent variables associated with the student at different times. For LONG format data, time dependent
+data for the student is spread out across multiple rows in the data set. The [SGPdata Package](https://github.com/CenterForAssessment/SGPdata), installed
+when one installs the [SGP Package](https://github.com/CenterForAssessment/SGP), includes exemplar WIDE and LONG data sets (sgpData and sgpData_LONG, respectively)
+to assist in setting up your data.
+
 
 
 Data should be in long format
