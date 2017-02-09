@@ -4,8 +4,8 @@ Data Formatting
 
 This wiki page provides **SGP** data formatting/preparation instructions for running SGP analyses.
 To help illustrate these formatting specifications there are exemplar data sets, **sgpData** and **sgpData_LONG**, embedded within
-the [SGPdata Package](https://github.com/CenterForAssessment/SGPdata).  Ensuring your data is set up in the proper format will minimize 
-later problems often encountered in running SGP analyses. 
+the [SGPdata Package](https://github.com/CenterForAssessment/SGPdata).  Ensuring your data is set up in the proper format will minimize
+later problems often encountered in running SGP analyses.
 
 
 ## WIDE versus LONG data format
@@ -18,7 +18,7 @@ to assist in setting up your data.
 
 In general, the lower level functions in the SGP package that do the calculations, ```studentGrowthPercentiles``` and ```studentGrowthProjections``` require WIDE formatted
 data whereas the higher level functions that are built toward operational analyses require LONG data. If running anything but the basic analyses, we recommend setting
-up your data in the LONG format as much of the capability of the package is built around the user supplying data in that way. 
+up your data in the LONG format as much of the capability of the package is built around the user supplying data in that way.
 
 
 ## Data should be in long format
@@ -26,10 +26,10 @@ up your data in the LONG format as much of the capability of the package is buil
 For our purposes, this means
 that each row represents a unique *student* by *content area* by *year*
 combination. Thus, in the final long file, each student, by content area by year
-identifier must be unique. 
+identifier must be unique.
 
-By contrast, in wide formatted data a row represents a unique student and contains 
-all available information for that student. For example, here are the first four rows 
+By contrast, in wide formatted data a row represents a unique student and contains
+all available information for that student. For example, here are the first four rows
 (and only the first 7 columns) of the sample data:
 
 ```
@@ -53,11 +53,11 @@ calculation of Student Growth Percentiles and how they should be
 formatted (if applicable).
 
 -   `ID` This column contains the unique student identifiers. This variable is of class *character*.
--   `CONTENT_AREA` This column describes the content area for a given row. Most data sets would 
-     presumably contain *MATHEMATICS* and *READING*, but other values are possible. These values 
-     must be capitalized. If analyses utilize embedded meta-data contained in [SGPstateData](https://github.com/CenterForAssessment/SGPstateData), then 
-     these names must match the states’ assessment information contained in the [SGPstateData](https://github.com/CenterForAssessment/SGPstateData) 
-     object that is embedded within the [SGP Package](https://github.com/CenterForAssessment/SGP).  
+-   `CONTENT_AREA` This column describes the content area for a given row. Most data sets would
+     presumably contain *MATHEMATICS* and *READING*, but other values are possible. These values
+     must be capitalized. If analyses utilize embedded meta-data contained in [SGPstateData](https://github.com/CenterForAssessment/SGPstateData), then
+     these names must match the states’ assessment information contained in the [SGPstateData](https://github.com/CenterForAssessment/SGPstateData)
+     object that is embedded within the [SGP Package](https://github.com/CenterForAssessment/SGP).
      Please contact @dbetebenner to have meta-data added to this object.
 
 -   `YEAR` This column gives either the academic year (e.g., *2011_2012*
@@ -87,48 +87,48 @@ visualization and reporting functionality:
 
 -   `ACHIEVEMENT_LEVEL` The achievement or proficiency category
     associated with each observed scale score. Values in this column
-    should be an *ordered factor*, and should match the assessment program
-    information included in the [SGPstateData](https://github.com/CenterForAssessment/SGPstateData) object.
+    should match the assessment program information included in
+    the [SGPstateData](https://github.com/CenterForAssessment/SGPstateData) object.
 
--   `FIRST_NAME` Student first name. A *character* or a *factor*.
+-   `FIRST_NAME` Student first name. A *character* or a *factor*. (Only required for individual student reports)
 
--   `LAST_NAME` Student last name. A *character* or a *factor*.
+-   `LAST_NAME` Student last name. A *character* or a *factor*. (Only required for individual student reports)
 
 -   `SCHOOL_NUMBER` Unique identifier for the school/institution in
     which a student is enrolled for the given year and content area. Either an *integer* or
-    *character*.
+    *character*. (Only required for aggregations and bubble plots)
 
 -   `SCHOOL_NAME` Name of the school/institution in which a student is
-    enrolled in a given year. Either a *factor* or *character*.
+    enrolled in a given year. Either a *factor* or *character*. ((Only required for aggregations and bubble plots))
 
 -   `DISTRICT_NUMBER` A unique identifier for the district/educational
     authority in which a student is enrolled in a given year. Either an
-    *integer* or *factor*.
+    *integer* or *factor*. (Only required for aggregations and bubble plots)
 
 -   `DISTRICT_NAME` District/educational authority name in which a
     student is enrolled in a given year. Either a *factor* or *character*.
+    (Only required for aggregations and bubble plots)
 
 -   `STATE_ENROLLMENT_STATUS` Binary indicator of whether the student
     was continuously enrolled in the state and should be included in
     summary statistics. Indicator must be a `factor`, preferably with
     informative labels such as those in ; `Enrolled State: Yes` and
-    `Enrolled State: No`.
+    `Enrolled State: No`. (Only required for aggregations and bubble plots)
 
 -   `DISTRICT_ENROLLMENT_STATUS` Binary indicator of whether the student
     was continuously enrolled and should be included in district summary
     statistics. Indicator must be a `factor`, preferably with
     informative labels such as those in ; `Enrolled District: Yes` and
-    `Enrolled District: No`.
+    `Enrolled District: No`. (Only required for aggregations and bubble plots)
 
 -   `SCHOOL_ENROLLMENT_STATUS` Binary indicator of whether the student
     was continuously enrolled and should be included in school summary
     statistics. Indicator must be a `factor`, preferably with
     informative labels such as those in ; `Enrolled School: Yes` and
-    `Enrolled School: No`.
+    `Enrolled School: No`. (Only required for aggregations and bubble plots)
 
 -   `ETHNICITY` Ethnicity and other demographic variables if summarization by
-    those groups is desired via summarizeSGP. 
-
+    those groups is desired via summarizeSGP. (Only required for aggregations and bubble plots)
 
 <a name='Data-Preparation-for-R'/>
 ## Data Preparation
