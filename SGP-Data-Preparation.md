@@ -21,7 +21,7 @@ data whereas the higher level functions that are built toward operational analys
 up your data in the LONG format as much of the capability of the package is built around the user supplying data in that way.
 
 
-## Data should be in long format
+## Setting up long format data
 
 For our purposes, this means
 that each row represents a unique *student* by *content area* by *year*
