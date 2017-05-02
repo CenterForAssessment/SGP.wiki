@@ -1,6 +1,5 @@
 <a name='Data-Formatting'/>
-Data Formatting
-===============
+# Data Formatting
 
 This wiki page provides **SGP** data formatting/preparation instructions for running SGP analyses.
 To help illustrate these formatting specifications there are exemplar data sets, **sgpData** and **sgpData_LONG**, embedded within
